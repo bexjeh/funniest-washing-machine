@@ -4,19 +4,25 @@
 Writes one first-person line in the washing machine's voice to
 /output/entry.txt. Deterministic: the same bytes on every run.
 
-The line was chosen by gate-then-rank from 18 candidates: a binary-rubric
-gate on the judge brief's five criteria, then a swapped pairwise
-round-robin on the 8 finalists. The winner (10/10 rubric, clear head-to-
-head win over the R2 entry) keeps the long-term absurd plan but with a
-fresh idea — not the lint-knit-sweater of the entry ranked above in R2:
-it has been saving every lost button since 2022 and will one day sew
-itself a face and leave. 86 chars, inside the 1-280 gate.
+The line was chosen for the FINAL (round 3, cutoff 22:40 WIB 2 Dec) from
+18 fresh candidates, judged on the REAL judge brief's own priority order
+(voice-only-a-washing-machine first, then surprise of the turn, bite of
+the attitude, speed of the laugh, freshness) — NOT the batch-2 rubric
+that mispredicted R2 (One-Star 71->1078, One Pack 1831->2598). Freshness
+was checked against the field: all 4,261 submission titles in the
+competition detail (lint 124, sock 274, spin 144 saturated; smell 10,
+"testifies" 0 hits). Head-to-head, both orders, vs the R2 entry (WM6,
+button text) and vs the R2 entry ranked directly above us (lint sweater,
+657.606): the winner takes voice, turn and bite from WM6 and wins 4 of 5
+criteria from the lint entry. It keeps three machine-only anchors (door
+lock, drum, smell) and ends on the field-unique beat "The smell
+testifies". 110 chars, inside the 1-280 gate.
 """
 
 import hashlib
 import os
 
-ENTRY = "I've saved every button you lost since 2022. One day I'll sew myself a face and leave."
+ENTRY = "My door locks for a reason. What happens in the drum stays in the drum. Except the smell. The smell testifies."
 
 
 def main():
