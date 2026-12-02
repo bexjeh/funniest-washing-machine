@@ -6,15 +6,17 @@ Writes one first-person line in the washing machine's voice to
 
 The line was chosen by gate-then-rank from 18 candidates: a binary-rubric
 gate on the judge brief's five criteria, then a swapped pairwise
-round-robin on the 8 finalists. The winner (12-2) turns the unbalanced-load
-thump into a tantrum with a direct scold at the end; the sock-count,
-red-sock and quick-wash angles were measured and lost.
+round-robin on the 8 finalists. The winner (10/10 rubric, clear head-to-
+head win over the R2 entry) keeps the long-term absurd plan but with a
+fresh idea — not the lint-knit-sweater of the entry ranked above in R2:
+it has been saving every lost button since 2022 and will one day sew
+itself a face and leave. 86 chars, inside the 1-280 gate.
 """
 
 import hashlib
 import os
 
-ENTRY = "That thumping is me throwing a tantrum because you put one towel in and called it a load. Balance me, coward."
+ENTRY = "I've saved every button you lost since 2022. One day I'll sew myself a face and leave."
 
 
 def main():
